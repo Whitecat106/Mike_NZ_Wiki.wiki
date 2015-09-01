@@ -47,8 +47,8 @@ This Wiki contains information on the various parts and aspects of the pack incl
 
 ##### Miscellaneous:
 
-    * Tail Chute
-    * Wings
+    * Saturn V Parts
+    * Aries I Booster
 
 ### Construction:
 
