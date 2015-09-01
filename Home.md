@@ -48,7 +48,7 @@ This Wiki contains information on the various parts and aspects of the pack incl
 ##### Miscellaneous:
 
     - Saturn V Parts
-    - Aries I Booster
+    - Ares I Booster
 
 ### Construction:
 
