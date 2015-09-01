@@ -15,31 +15,31 @@ This Wiki contains information on the various parts and aspects of the pack incl
 
 ##### Space Shuttle:
 
-    * Airlock - Crew Compartment
-    * APAS
-    * Body Flap
-    * Booster Separator
-    * Booster Nose Cone
-    * Carrier
-    * Control Left/Right
-    * EDO
-    * Enterprise
-    * External Tank
-    * External Tank Doors
-    * FSS Base / Rotator
-    * Landing Gear
-    * OMS Engine
-    * One Piece
-    * Orbiter
-    * Pallet
-    * Rear Cone
-    * SLIC
-    * SpaceHab
-    * SRB
-    * SSME
-    * Tail 
-    * Tail Chute
-    * Wings
+    - Airlock - Crew Compartment
+    - APAS
+    - Body Flap
+    - Booster Separator
+    - Booster Nose Cone
+    - Carrier
+    - Control Left/Right
+    - EDO
+    - Enterprise
+    - External Tank
+    - External Tank Doors
+    - FSS Base / Rotator
+    - Landing Gear
+    - OMS Engine
+    - One Piece
+    - Orbiter
+    - Pallet
+    - Rear Cone
+    - SLIC
+    - SpaceHab
+    - SRB
+    - SSME
+    - Tail 
+    - Tail Chute
+    - Wings
 
 ##### ISS:
 
@@ -47,15 +47,15 @@ This Wiki contains information on the various parts and aspects of the pack incl
 
 ##### Miscellaneous:
 
-    * Saturn V Parts
-    * Aries I Booster
+    - Saturn V Parts
+    - Aries I Booster
 
 ### Construction:
 
-    * Space Shuttle (STS)
-    * Space Shuttle (Saturn V)
-    * Space Shuttle (Enterprise)
-    * ISS 
+    - Space Shuttle (STS)
+    - Space Shuttle (Saturn V)
+    - Space Shuttle (Enterprise)
+    - ISS 
 
 ### Flight Plan:
 
