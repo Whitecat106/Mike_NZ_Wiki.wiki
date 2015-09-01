@@ -15,7 +15,7 @@ This Wiki contains information on the various parts and aspects of the pack incl
 
 ##### Space Shuttle:
 
-    * Airlock / Crew Compartment
+    * [Airlock - Crew Compartment](https://github.com/Whitecat106/Mike_NZ_Wiki/wiki/Airlock---Crew-Compartment)
     * APAS
     * Body Flap
     * Booster Separator
