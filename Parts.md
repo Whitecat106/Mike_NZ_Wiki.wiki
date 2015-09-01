@@ -1,0 +1,1 @@
+The combined packs contain around 70 parts. 
